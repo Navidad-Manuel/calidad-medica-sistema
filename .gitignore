@@ -1,0 +1,12 @@
+# Excluir archivos binarios de base de datos
+*.db
+*.sqlite
+*.db-journal
+
+# Excluir archivos temporales
+*.tmp
+*.temp
+
+# Excluir archivos del sistema
+.DS_Store
+Thumbs.db
